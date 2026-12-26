@@ -1,0 +1,130 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-forest: #173D32;
+  --color-forest-deep: #112F26;
+  --color-emerald: #276B55;
+  --color-emerald-soft: #317F66;
+  --color-ivory: #F8F6EF;
+  --color-paper: #FDFCF8;
+  --color-beige: #EAE3D5;
+  --color-beige-line: #DDD4C1;
+  --color-gold: #C5A66A;
+  --color-gold-deep: #9F8145;
+  --color-ink: #242A27;
+  --color-muted: #5C6660;
+  --font-sans: var(--font-ibm-plex), "IBM Plex Sans Arabic", "Tajawal", system-ui, sans-serif;
+  --font-amiri: var(--font-amiri-family), "Amiri", Georgia, serif;
+  --font-quran: var(--font-amiri-quran), "Amiri Quran", "Amiri", serif;
+}
+
+:root {
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+}
+
+html {
+  direction: rtl;
+  scroll-behavior: smooth;
+  background-color: #F8F6EF;
+  color: #242A27;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  font-family: var(--font-ibm-plex), "IBM Plex Sans Arabic", system-ui, sans-serif;
+  background-color: #F8F6EF;
+  color: #242A27;
+  min-height: 100dvh;
+  overflow-x: hidden;
+  /* Delicate Islamic 8-point geometric star pattern at ultra-low opacity */
+  background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23173D32' stroke-opacity='0.038' stroke-width='0.8'%3E%3Cpath d='M40 6l9.9 24.1L74 40l-24.1 9.9L40 74l-9.9-24.1L6 40l24.1-9.9z'/%3E%3Crect x='23' y='23' width='34' height='34' transform='rotate(45 40 40)'/%3E%3Ccircle cx='40' cy='40' r='5'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 80px 80px;
+}
+
+.font-quran {
+  font-family: var(--font-amiri-quran), "Amiri Quran", "Amiri", serif;
+  font-feature-settings: "kern" 1, "liga" 1, "mark" 1, "mkmk" 1;
+}
+
+.font-display-ar {
+  font-family: var(--font-amiri-family), "Amiri", Georgia, serif;
+}
+
+/* Subtle Islamic geometric overlay inside dark green focal surfaces */
+.bg-islamic-dark {
+  background-color: #173D32;
+  background-image: url("data:image/svg+xml,%3Csvg width='96' height='96' viewBox='0 0 96 96' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23C5A66A' stroke-opacity='0.09' stroke-width='0.8'%3E%3Cpath d='M48 8l11.7 28.3L88 48l-28.3 11.7L48 88 36.3 59.7 8 48l28.3-11.7z'/%3E%3Crect x='28' y='28' width='40' height='40' transform='rotate(45 48 48)'/%3E%3Ccircle cx='48' cy='48' r='6'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 96px 96px;
+}
+
+/* Parchment card style: hairline border, whisper shadow */
+.surface-paper {
+  background-color: rgba(253, 252, 248, 0.92);
+  border: 1px solid #DDD4C1;
+  box-shadow: 0 4px 24px -16px rgba(23, 61, 50, 0.16);
+}
+
+.surface-soft {
+  background-color: #F2ECE0;
+  border: 1px solid #E1D8C5;
+}
+
+/* Delicate ayah number ornament */
+.ayah-marker {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.9em;
+  height: 1.9em;
+  margin-inline: 0.22em;
+  padding-inline: 0.2em;
+  font-family: var(--font-ibm-plex), "IBM Plex Sans Arabic", sans-serif;
+  font-size: 0.56em;
+  font-weight: 600;
+  line-height: 1;
+  border-radius: 9999px;
+  border: 1px solid currentColor;
+  vertical-align: middle;
+  opacity: 0.85;
+}
+
+/* Gentle entrance & completion animations respecting reduced motion */
+@keyframes softFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-soft-enter {
+  animation: softFadeUp 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-soft-enter {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Custom calm scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #D2C7B0;
+  border-radius: 9999px;
+}
