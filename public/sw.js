@@ -1,10 +1,11 @@
-const CACHE_VERSION = "mama-halima-v1";
+const CACHE_VERSION = "mama-halima-v2";
 const STATIC_CACHE = `${CACHE_VERSION}-static`;
 const QURAN_CACHE = `${CACHE_VERSION}-quran`;
 const PAGES_CACHE = `${CACHE_VERSION}-pages`;
 
 const PRECACHE_URLS = [
   "/",
+  "/?source=pwa",
   "/manifest.webmanifest",
   "/favicon.png",
   "/images/mama-halima-logo.webp",
@@ -64,9 +65,10 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  // Cache-first for static brand icons and images
+  // Cache-first for static brand icons, splash screens, and images
   if (
     url.pathname.startsWith("/icons/") ||
+    url.pathname.startsWith("/splash/") ||
     url.pathname.startsWith("/images/") ||
     url.pathname.startsWith("/_next/static/")
   ) {
@@ -96,7 +98,9 @@ self.addEventListener("fetch", (event) => {
           return response;
         })
         .catch(async () => {
-          const cached = await caches.match(request);
+          const cached =
+            (await caches.match(request)) ||
+            (await caches.match(request, { ignoreSearch: true }));
           if (cached) return cached;
           const homeFallback = await caches.match("/");
           return homeFallback || new Response("أنت غير متصل بالإنترنت حاليًا.", {
