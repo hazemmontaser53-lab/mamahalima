@@ -12,7 +12,35 @@ export interface DispatchSummary {
   skippedCount: number;
 }
 
+let isDispatching = false;
+
 export async function dispatchDailyPushNotifications(opts?: {
+  forceWindow?: boolean;
+  onlyActorKey?: string;
+}): Promise<DispatchSummary> {
+  if (!opts?.forceWindow && !opts?.onlyActorKey && isDispatching) {
+    return {
+      vapidConfigured: isVapidConfigured(),
+      totalActiveSubscriptions: 0,
+      eligibleCount: 0,
+      sentCount: 0,
+      expiredCount: 0,
+      failedCount: 0,
+      skippedCount: 0,
+    };
+  }
+
+  const shouldLock = !opts?.forceWindow && !opts?.onlyActorKey;
+  if (shouldLock) isDispatching = true;
+
+  try {
+    return await dispatchInternal(opts);
+  } finally {
+    if (shouldLock) isDispatching = false;
+  }
+}
+
+async function dispatchInternal(opts?: {
   forceWindow?: boolean;
   onlyActorKey?: string;
 }): Promise<DispatchSummary> {
