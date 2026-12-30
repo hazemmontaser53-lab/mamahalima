@@ -70,7 +70,7 @@ export default function AdminPage() {
   const [msgSched, setMsgSched] = useState("");
 
   // Template editor state
-  const [tplTitle, setTplTitle] = useState("ماما حليمة | صدقة جارية");
+  const [tplTitle, setTplTitle] = useState("حليمة القرآن | صدقة جارية");
   const [tplBody, setTplBody] = useState("");
   const [tplUrl, setTplUrl] = useState("/");
 
@@ -406,7 +406,7 @@ export default function AdminPage() {
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
           <h1 className="font-display-ar text-2xl font-bold text-[#173D32]">
-            لوحة إدارة ماما حليمة
+            لوحة إدارة حليمة القرآن
           </h1>
           <div className="mt-1 flex flex-wrap items-center gap-2 text-xs text-[#5C6660]">
             <span className="rounded-full bg-[#173D32]/10 px-2.5 py-0.5 font-medium text-[#173D32]">

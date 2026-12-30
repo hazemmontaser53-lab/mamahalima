@@ -155,7 +155,7 @@ export default function HomePage() {
         <div className="mx-auto mb-4 h-20 w-20 overflow-hidden rounded-2xl border-2 border-[#C5A66A]/65 bg-[#173D32] shadow-md sm:h-24 sm:w-24">
           <img
             src="/images/mama-halima-logo.webp"
-            alt="ماما حليمة | صدقة جارية"
+            alt="حليمة القرآن | صدقة جارية"
             className="h-full w-full object-cover"
             width={96}
             height={96}

@@ -3,7 +3,7 @@ import path from "node:path";
 import sharp from "sharp";
 
 const ROOT = process.cwd();
-const SOURCE = path.join(ROOT, "logo.jpg");
+const SOURCE = path.join(ROOT, "logo2.jpg");
 const ICONS_DIR = path.join(ROOT, "public", "icons");
 const IMAGES_DIR = path.join(ROOT, "public", "images");
 

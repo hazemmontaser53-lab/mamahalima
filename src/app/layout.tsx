@@ -79,7 +79,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#14352C",
+  themeColor: "#13342B",
   colorScheme: "light",
   width: "device-width",
   initialScale: 1,
@@ -99,8 +99,8 @@ const CRITICAL_SPLASH_CSS = `
   justify-content: center;
   gap: 20px;
   padding: 24px;
-  background-color: #14352C;
-  background-image: radial-gradient(circle at 50% 44%, rgba(39, 107, 85, 0.34), rgba(20, 53, 44, 0) 58%);
+  background-color: #13342B;
+  background-image: radial-gradient(circle at 50% 44%, rgba(39, 107, 85, 0.34), rgba(19, 52, 43, 0) 58%);
   color: #F8F6EF;
   text-align: center;
   direction: rtl;
@@ -119,7 +119,7 @@ const CRITICAL_SPLASH_CSS = `
   overflow: hidden;
   border: 1.5px solid rgba(197, 166, 106, 0.58);
   box-shadow: 0 20px 50px -20px rgba(0, 0, 0, 0.55);
-  background-color: #14352C;
+  background-color: #13342B;
   flex-shrink: 0;
 }
 .mh-splash-logo img {
@@ -186,12 +186,12 @@ export default function RootLayout({
           id="mh-boot-splash"
           role="status"
           aria-live="polite"
-          aria-label="جاري تحميل تطبيق ماما حليمة صدقة جارية"
+          aria-label="جاري تحميل تطبيق حليمة القرآن"
         >
           <div className="mh-splash-logo">
             <img
               src="/images/mama-halima-logo.webp"
-              alt="شعار ماما حليمة"
+              alt="شعار حليمة القرآن"
               width={168}
               height={168}
               decoding="sync"

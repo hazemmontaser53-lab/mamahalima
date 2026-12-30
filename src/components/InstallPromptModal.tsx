@@ -33,14 +33,14 @@ export function InstallPromptModal({
           <div className="flex items-center gap-3">
             <img
               src="/images/mama-halima-logo.webp"
-              alt="ماما حليمة"
+              alt="حليمة القرآن"
               className="h-12 w-12 rounded-2xl border border-[#C5A66A]/65 object-cover"
             />
             <div>
               <h2 id="install-dialog-title" className="text-base font-semibold text-[#173D32]">
                 إضافة التطبيق إلى الشاشة الرئيسية
               </h2>
-              <p className="text-xs text-[#5C6660]">خلي ماما حليمة دايمًا قريبة منك</p>
+              <p className="text-xs text-[#5C6660]">خلي حليمة القرآن دايمًا قريب منك</p>
             </div>
           </div>
           <button
@@ -54,7 +54,7 @@ export function InstallPromptModal({
         </div>
 
         <p className="mt-4 text-sm leading-relaxed text-[#242A27]">
-          ضيف التطبيق على شاشة موبايلك ليفتح بسرعة كتطبيق كامل مع أيقونة ماما حليمة وإمكانية
+          ضيف التطبيق على شاشة موبايلك ليفتح بسرعة كتطبيق كامل مع أيقونة حليمة القرآن وإمكانية
           الوصول إلى القرآن الكريم والدعاء بلمسة واحدة.
         </p>
 

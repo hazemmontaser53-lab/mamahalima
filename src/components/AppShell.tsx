@@ -118,7 +118,7 @@ export function AppShell({ children }: { children: ReactNode }) {
       setCanInstallPrompt(false);
       deferredPromptRef.current = null;
       setBannerMode("none");
-      showToast("تم تثبيت تطبيق ماما حليمة على جهازك بنجاح.");
+      showToast("تم تثبيت تطبيق حليمة القرآن على جهازك بنجاح.");
     };
 
     window.addEventListener("beforeinstallprompt", handleBeforeInstall);
@@ -233,12 +233,12 @@ export function AppShell({ children }: { children: ReactNode }) {
             <Link
               href="/"
               className="flex min-w-0 items-center gap-2.5 focus:outline-none"
-              aria-label="ماما حليمة | صدقة جارية — الرئيسية"
+              aria-label="حليمة القرآن | صدقة جارية — الرئيسية"
             >
               <div className="relative h-10 w-10 shrink-0 overflow-hidden rounded-xl border border-[#C5A66A]/65 bg-[#173D32] shadow-sm">
                 <img
                   src="/images/mama-halima-logo.webp"
-                  alt="شعار ماما حليمة صدقة جارية"
+                  alt="شعار حليمة القرآن صدقة جارية"
                   className="h-full w-full object-cover"
                   width={40}
                   height={40}
@@ -350,11 +350,11 @@ export function AppShell({ children }: { children: ReactNode }) {
               <div className="flex items-start gap-3">
                 <img
                   src="/images/mama-halima-logo.webp"
-                  alt="ماما حليمة"
+                  alt="حليمة القرآن"
                   className="h-11 w-11 shrink-0 rounded-xl border border-[#C5A66A]/60 object-cover"
                 />
                 <div className="min-w-0 flex-1">
-                  <p className="text-sm font-semibold">خلي ماما حليمة دايمًا قريبة منك</p>
+                  <p className="text-sm font-semibold">خلي حليمة القرآن دايمًا قريب منك</p>
                   <p className="mt-1 text-xs leading-relaxed text-[#EAE3D5]/85">
                     ضيف التطبيق على شاشة موبايلك، وخلي الدعاء والقرآن أقرب ليك كل يوم.
                   </p>

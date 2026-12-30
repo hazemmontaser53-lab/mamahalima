@@ -31,7 +31,7 @@ let specs: [SplashSpec] = [
 
 let fm = FileManager.default
 let cwd = fm.currentDirectoryPath
-let logoPath = "\(cwd)/logo.jpg"
+let logoPath = "\(cwd)/logo2.jpg"
 let outDir = "\(cwd)/public/splash"
 
 try fm.createDirectory(atPath: outDir, withIntermediateDirectories: true)
@@ -42,8 +42,8 @@ guard let logoImage = NSImage(contentsOfFile: logoPath),
     exit(1)
 }
 
-// Match the exact sampled background color of logo.jpg (#14352C)
-let bgColor = NSColor(srgbRed: 20.0/255.0, green: 53.0/255.0, blue: 44.0/255.0, alpha: 1.0)
+// Match the exact sampled background color of logo2.jpg (#13342B)
+let bgColor = NSColor(srgbRed: 19.0/255.0, green: 52.0/255.0, blue: 43.0/255.0, alpha: 1.0)
 let goldColor = NSColor(srgbRed: 197.0/255.0, green: 166.0/255.0, blue: 106.0/255.0, alpha: 1.0)
 let goldBorder = NSColor(srgbRed: 197.0/255.0, green: 166.0/255.0, blue: 106.0/255.0, alpha: 0.55)
 let textColor = NSColor(srgbRed: 248.0/255.0, green: 246.0/255.0, blue: 239.0/255.0, alpha: 1.0)

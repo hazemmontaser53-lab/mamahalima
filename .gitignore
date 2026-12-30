@@ -5,6 +5,7 @@ out/
 .env.local
 .env*.local
 /data/
+/backups/
 .DS_Store
 *.log
 next-env.d.ts

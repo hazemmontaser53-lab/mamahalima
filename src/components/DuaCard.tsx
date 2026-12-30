@@ -22,7 +22,7 @@ export function DuaCard({
   const [localCount, setLocalCount] = useState(dua.prayers_count);
   const [prayedToday, setPrayedToday] = useState(Boolean(dua.prayed_today));
 
-  const shareText = `${dua.text_ar}\n\n— ${dua.reference}\nمن تطبيق: ماما حليمة | صدقة جارية`;
+  const shareText = `${dua.text_ar}\n\n— ${dua.reference}\nمن تطبيق: حليمة القرآن | صدقة جارية`;
 
   const handleCopy = async () => {
     const ok = await copyText(shareText);

@@ -21,9 +21,6 @@ export function Footer() {
         <Link href="/report" className="hover:text-[#173D32]">
           الإبلاغ عن خطأ أو اقتراح
         </Link>
-        <Link href="/admin" className="text-[#5C6660]/75 hover:text-[#173D32]">
-          الإدارة
-        </Link>
       </div>
     </footer>
   );

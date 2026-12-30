@@ -1,4 +1,4 @@
-const CACHE_VERSION = "mama-halima-v2";
+const CACHE_VERSION = "halima-quran-v3";
 const STATIC_CACHE = `${CACHE_VERSION}-static`;
 const QURAN_CACHE = `${CACHE_VERSION}-quran`;
 const PAGES_CACHE = `${CACHE_VERSION}-pages`;
@@ -115,7 +115,7 @@ self.addEventListener("fetch", (event) => {
 // Real Web Push Notification Handler
 self.addEventListener("push", (event) => {
   let payload = {
-    title: "ماما حليمة | صدقة جارية",
+    title: "حليمة القرآن | صدقة جارية",
     body: "متنساش نصيب ماما حليمة من دعائك ووردك اليوم.",
     url: "/",
     tag: "mama-halima-daily",

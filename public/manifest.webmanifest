@@ -1,8 +1,8 @@
 {
   "id": "/",
   "name": "صدقة جارية على روح ماما حليمة",
-  "short_name": "ماما حليمة",
-  "description": "صدقة جارية على روح ماما حليمة — القرآن الكريم، الأدعية اليومية، والختمة الجماعية.",
+  "short_name": "حليمة القرآن",
+  "description": "حليمة القرآن — صدقة جارية على روح ماما حليمة: القرآن الكريم، الأدعية اليومية، والختمة الجماعية.",
   "start_url": "/?source=pwa",
   "scope": "/",
   "display": "standalone",
@@ -10,8 +10,8 @@
   "orientation": "portrait",
   "dir": "rtl",
   "lang": "ar",
-  "background_color": "#14352C",
-  "theme_color": "#14352C",
+  "background_color": "#13342B",
+  "theme_color": "#13342B",
   "categories": ["lifestyle", "books"],
   "icons": [
     {

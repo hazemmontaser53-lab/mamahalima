@@ -357,7 +357,7 @@ function QuranReaderInner() {
   };
 
   const handleShareAyah = async (sel: SelectedAyah) => {
-    const text = `﴿${sel.ayah.t}﴾\n[${sel.surahName}: ${sel.ayah.n}]\nمن تطبيق: ماما حليمة | صدقة جارية`;
+    const text = `﴿${sel.ayah.t}﴾\n[${sel.surahName}: ${sel.ayah.n}]\nمن تطبيق: حليمة القرآن | صدقة جارية`;
     const url = `${window.location.origin}/quran?surah=${sel.surahNumber}&ayah=${sel.ayah.n}&page=${sel.ayah.p}`;
     const result = await shareOrCopyText({
       title: `${sel.surahName} — الآية ${sel.ayah.n}`,

@@ -1,8 +1,8 @@
 import type { DuaCategory, DuaSourceType } from "./types";
 
-export const APP_NAME = "ماما حليمة";
+export const APP_NAME = "حليمة القرآن";
 export const APP_SUBTITLE = "صدقة جارية";
-export const APP_FULL_TITLE = "ماما حليمة | صدقة جارية";
+export const APP_FULL_TITLE = "حليمة القرآن | صدقة جارية";
 export const APP_SLOGAN = "كل آية تقرأها، وكل دعوة ترفعها، لعلها تكون نورًا ورحمة.";
 export const APP_DEDICATION =
   "صدقة جارية على روح ماما حليمة، نسأل الله أن يجعل قبرها روضة من رياض الجنة.";
